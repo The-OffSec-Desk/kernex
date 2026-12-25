@@ -1,5 +1,7 @@
 # KERNEX
 
+<img src="kernex-logo.png" alt="KERNEX logo" width="200">
+
 **AI-Assisted Kernel Exploitation Reasoning System**
 
 > Status: currently in early development — V1 scaffolding in progress. Not yet functional. See [Project Status](#project-status) below.
