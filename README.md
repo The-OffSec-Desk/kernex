@@ -2,7 +2,7 @@
 
 **AI-Assisted Kernel Exploitation Reasoning System**
 
-> Status: early development — V1 scaffolding in progress. Not yet functional. See [Project Status](#project-status) below.
+> Status: currently in early development — V1 scaffolding in progress. Not yet functional. See [Project Status](#project-status) below.
 
 ---
 
@@ -93,11 +93,8 @@ This project treats exploitation knowledge as something to be *encoded*, not col
 
 ## Contributing
 
-Not open to external contributions yet — V1 is a solo, disciplined build to prove the core reasoning approach works before scope expands. That may change at V6.
+Not open to external contributions yet — V1 is a solo, build to prove the core reasoning approach works before scope expands. That may change at V6.
 
-## Author
-
-Built by **Kalu** ([@Gr3ytrac3](https://github.com/Gr3ytrac3)) under **The OffSec Desk**.
 
 ## Legal / Ethical
 
@@ -105,4 +102,4 @@ This project exists to advance understanding of kernel security, not to enable h
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE). *(Add the LICENSE file before first push if you haven't yet.)*
+MIT — see [`LICENSE`](LICENSE).
