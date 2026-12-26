@@ -13,6 +13,7 @@
 KERNEX is a reasoning system for Linux kernel vulnerability exploitability analysis. Given kernel source, a patch, or a crash log, it produces a structured assessment: vulnerability classification, root cause, exploitability likelihood, reachable primitives, constraints, and recommended next steps — grounded in a curated knowledge base of real exploitation patterns, not model memory.
 
 **It is not:**
+
 - a vulnerability scanner
 - an automated exploit generator
 - a "push button → root shell" tool
@@ -41,20 +42,20 @@ input → preprocessing → retrieval → reasoning → validation → output
 5. **Validation** — checks the output references real code elements and follows the required structure; rejects and retries on failure
 6. **Output** — a fixed six-section report: type, root cause, exploitability, primitives, constraints, next steps
 
-The knowledge base is the core asset. Each entry encodes an abstract exploitation *pattern* — not a CVE summary — with its conditions, the primitives it unlocks, and a verified real-world example. Retrieval matches against these patterns, not raw text.
+The knowledge base is the core asset. Each entry encodes an abstract exploitation _pattern_ — not a CVE summary — with its conditions, the primitives it unlocks, and a verified real-world example. Retrieval matches against these patterns, not raw text.
 
 ## Project status
 
 KERNEX is being built in public, in strict version scope — depth before breadth. Current focus:
 
-| Version | Scope | Status |
-|---|---|---|
-| **V1** | UAF only, manual code input, 25–30 hand-verified KB entries | **in progress** |
-| V2 | Patch/diff + crash log input | planned |
-| V3 | Explicit primitive-chain reasoning, more vuln classes | planned |
-| V4 | Conversational follow-up | planned |
-| V5 | Fuzzer/static-analysis integration, batch triage | planned |
-| V6 | Community-contributed knowledge base, benchmarking | planned |
+| Version | Scope                                                       | Status          |
+| ------- | ----------------------------------------------------------- | --------------- |
+| **V1**  | UAF only, manual code input, 25–30 hand-verified KB entries | **in progress** |
+| V2      | Patch/diff + crash log input                                | planned         |
+| V3      | Explicit primitive-chain reasoning, more vuln classes       | planned         |
+| V4      | Conversational follow-up                                    | planned         |
+| V5      | Fuzzer/static-analysis integration, batch triage            | planned         |
+| V6      | Community-contributed knowledge base, benchmarking          | planned         |
 
 Nothing in this repo produces a real analysis yet. The pipeline modules are scaffolded; the knowledge base is being written one verified entry at a time. Progress and reasoning behind each decision are documented as they happen — see the writeups linked below.
 
@@ -91,16 +92,15 @@ Not functional yet — placeholder for when V1 reaches a working state.
 
 ## Knowledge base philosophy
 
-This project treats exploitation knowledge as something to be *encoded*, not collected. Every entry is written by hand from a fully read patch and writeup — never generated or scraped — and validated against a strict schema before it's trusted. A smaller, rigorously verified knowledge base is worth more than a large shallow one; retrieval quality depends entirely on it.
+This project treats exploitation knowledge as something to be _encoded_, not collected. Every entry is written by hand from a fully read patch and writeup — never generated or scraped — and validated against a strict schema before it's trusted. A smaller, rigorously verified knowledge base is worth more than a large shallow one; retrieval quality depends entirely on it.
 
 ## Contributing
 
 Not open to external contributions yet — V1 is a solo, build to prove the core reasoning approach works before scope expands. That may change at V6.
 
-
 ## Legal / Ethical
 
-This project exists to advance understanding of kernel security, not to enable harm. All research referenced or encoded here is drawn from publicly disclosed vulnerabilities and responsibly published writeups. Nothing in this repository is intended to be used against any system without the explicit authorization of its owner. You are responsible for how you use what's here — see the full disclaimer on [cyberdevhq](#) *(link once published)*.
+This project exists to advance understanding of kernel security, not to enable harm. All research referenced or encoded here is drawn from publicly disclosed vulnerabilities and responsibly published writeups. Nothing in this repository is intended to be used against any system without the explicit authorization of its owner. You are responsible for how you use what's here.
 
 ## License
 
